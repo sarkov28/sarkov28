@@ -4,7 +4,9 @@ sarkov28<br>
 
 https://sarkov28.hatenablog.com/entry/2022/03/29/160915<br>
 <br>
-https://orcid.org/0009-0000-9544-8622<br>
+ORCID: https://orcid.org/0009-0000-9544-8622<br>
+<br>
+pubpeer (as Ricinodendron heudelotii): https://pubpeer.com/profile/a303f1fe-f4ef-4ae7-83f4-ad99d184d732
 <br>
 https://x.com/sarkov28<br>
 
